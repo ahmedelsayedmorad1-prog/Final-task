@@ -1,0 +1,308 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>أهمية نظم المعلومات في المؤسسات</title>
+
+  <style>
+    :root {
+      --bg: #080d18;
+      --card: #111c30;
+      --text: #ffffff;
+      --muted: #d1d5db;
+      --primary: #d4af37;
+      --blue: #173b70;
+      --border: #b8942e;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: "Segoe UI", Tahoma, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.9;
+      font-size: 17px;
+    }
+
+    header {
+      background: linear-gradient(135deg, #0b1b35, #173b70);
+      color: #d4af37;
+      text-align: center;
+      padding: 48px 20px;
+      border-bottom: 3px solid var(--primary);
+    }
+
+    header h1 {
+      font-size: 2rem;
+      margin-bottom: 8px;
+    }
+
+    header p {
+      color: #ffffff;
+    }
+
+    main {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 24px 16px 48px;
+    }
+
+    .welcome-screen {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 20px;
+      background: linear-gradient(135deg, #080d18, #142c50);
+    }
+
+    .welcome-screen h1 {
+      color: #d4af37;
+      font-size: 2.2rem;
+      margin-bottom: 15px;
+    }
+
+    .welcome-screen p {
+      color: #ffffff;
+      margin-bottom: 30px;
+    }
+
+    button {
+      font-family: inherit;
+      font-size: 1.1rem;
+      font-weight: bold;
+      background: linear-gradient(135deg, #d4af37, #f5d76e);
+      color: #080d18;
+      border: 2px solid #ffffff;
+      padding: 14px 32px;
+      border-radius: 10px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      background: #ffffff;
+      transform: scale(1.05);
+    }
+
+    #welcomeMsg {
+      display: none;
+      background: #173b70;
+      color: #f5d76e;
+      border: 1px solid #d4af37;
+      padding: 14px 18px;
+      border-radius: 10px;
+      text-align: center;
+      margin-bottom: 24px;
+      font-weight: bold;
+    }
+
+    section {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 24px;
+      margin-bottom: 20px;
+      box-shadow: 0 3px 12px rgba(212, 175, 55, 0.08);
+    }
+
+    section h2 {
+      color: #d4af37;
+      font-size: 1.4rem;
+      margin-bottom: 12px;
+      padding-bottom: 8px;
+      border-bottom: 2px solid #173b70;
+    }
+
+    section p {
+      color: var(--muted);
+      text-align: justify;
+    }
+
+    section ul {
+      padding-right: 24px;
+      color: var(--muted);
+    }
+
+    .table-wrap {
+      overflow-x: auto;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 8px;
+    }
+
+    th, td {
+      border: 1px solid #d4af37;
+      padding: 10px 14px;
+      text-align: right;
+    }
+
+    th {
+      background: #173b70;
+      color: #f5d76e;
+    }
+
+    td {
+      color: #ffffff;
+    }
+
+    tr:nth-child(even) td {
+      background: #1a2940;
+    }
+
+    footer {
+      text-align: center;
+      color: #d4af37;
+      padding: 20px;
+      font-size: 0.9rem;
+      border-top: 1px solid #d4af37;
+      background: #080d18;
+    }
+
+    #content {
+      display: none;
+    }
+
+    @media (max-width: 600px) {
+      header h1 {
+        font-size: 1.5rem;
+      }
+
+      .welcome-screen h1 {
+        font-size: 1.7rem;
+      }
+
+      body {
+        font-size: 16px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- شاشة الترحيب -->
+  <div class="welcome-screen" id="welcomeScreen">
+    <h1>مرحباً بك في صفحتي البحثية</h1>
+
+    <p>أهمية نظم المعلومات في المؤسسات</p>
+
+    <button id="welcomeBtn">
+      اضغط للترحيب 👋
+    </button>
+  </div>
+
+  <!-- محتوى البحث -->
+  <div id="content">
+
+    <header>
+      <h1>أهمية نظم المعلومات في المؤسسات</h1>
+      <p> — احمد السيد احمد محمد مراد  سكشن 4 الفرقة الثانية، نظم المعلومات</p>
+    </header>
+
+    <main>
+
+      <div id="welcomeMsg">
+        أهلاً بك في صفحتي البحثية! أتمنى أن تستفيد من المحتوى 🌟
+      </div>
+
+      <section>
+        <h2>مقدمة</h2>
+        <p>
+          تُعد نظم المعلومات من أهم الأدوات التي تعتمد عليها المؤسسات الحديثة في جمع البيانات
+          وتخزينها ومعالجتها، بهدف دعم اتخاذ القرار وتحسين كفاءة العمل. وتجمع هذه النظم بين
+          الأفراد والتقنيات والإجراءات لتقديم معلومات دقيقة في الوقت المناسب.
+        </p>
+      </section>
+
+      <section>
+        <h2>مكونات نظم المعلومات</h2>
+        <ul>
+          <li>العتاد (Hardware): الأجهزة والخوادم.</li>
+          <li>البرمجيات (Software): التطبيقات وأنظمة التشغيل.</li>
+          <li>قواعد البيانات (Databases): مكان حفظ البيانات وتنظيمها.</li>
+          <li>الأفراد والإجراءات: من يستخدم النظام وكيف يعمل.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>أنواع نظم المعلومات</h2>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>النوع</th>
+                <th>الوظيفة</th>
+                <th>مثال</th>
+              </tr>
+            </thead>
+
+            <tbody>
+              <tr>
+                <td>معالجة المعاملات (TPS)</td>
+                <td>تسجيل العمليات اليومية</td>
+                <td>نظام نقاط البيع</td>
+              </tr>
+
+              <tr>
+                <td>نظم المعلومات الإدارية (MIS)</td>
+                <td>إعداد تقارير للإدارة</td>
+                <td>تقارير المبيعات الشهرية</td>
+              </tr>
+
+              <tr>
+                <td>دعم القرار (DSS)</td>
+                <td>تحليل البيانات لاتخاذ القرار</td>
+                <td>لوحات التحليل والتوقعات</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section>
+        <h2>الخلاصة</h2>
+        <p>
+          تساعد نظم المعلومات المؤسسات على تنظيم بياناتها وتسريع العمل وتقليل الأخطاء،
+          ولذلك أصبح فهمها ضرورياً لأي دارس في مجال تقنية المعلومات.
+        </p>
+      </section>
+
+    </main>
+
+    <footer>
+      © 2026 — التكليف النهائي: CSS و JavaScript
+    </footer>
+
+  </div>
+
+  <script>
+    // زر الترحيب والدخول إلى محتوى البحث
+    document.getElementById("welcomeBtn").addEventListener("click", function () {
+
+      document.getElementById("welcomeScreen").style.display = "none";
+
+      document.getElementById("content").style.display = "block";
+
+      document.getElementById("welcomeMsg").style.display = "block";
+
+      window.scrollTo(0, 0);
+
+    });
+  </script>
+
+</body>
+</html>
